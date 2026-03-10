@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+Namaste. After pursuing my engineering in Computer Science discipline, I joined Bhabha Atomic Research Centre as a Scientific Officer. 
+
+As a software engineer, I have designed and developed numerous mission-critical software applications/utilities instrumental in carrying out accelerator based Basic/Applied Nuclear Research. I have a wide experience spanning across the entire Software Development Life Cycle, AI/ML, DevOps, Cloud Computing.
+
+On the strength of my technical skills, I have carried out and delivered numerous transformative software development projects from grounds up specializing in hardware/software integration. Picking from what’s already in public domain, a subset of work carried out is listed on https://orcid.org/0009-0000-3931-4646 . 
+
+Being embedded in a scientific organization has taught me that any challenge can be surmounted by collaborative work and by following the tenets of incrementalism in software development. 
+
+Besides my work, I occasionally pen my thoughts at https://abhinavscribbles.wordpress.com on a variety of subjects that interests me.
+
 <!--
 **abhinavkrjha/abhinavkrjha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
